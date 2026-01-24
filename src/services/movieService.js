@@ -9,7 +9,7 @@ export const searchMovies = async (query, type) => {
       params: {
         apikey: API_KEY,
         s: query,
-        type: type
+        type: type === 'all' ? '' : type 
       }
     });
     return response.data;
